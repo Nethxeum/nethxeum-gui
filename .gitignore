@@ -38,3 +38,6 @@ tags
 [._]*.un~
 build-ubuntu/
 build-ubuntu/
+build_log*.txt
+*.deb
+.claude/
