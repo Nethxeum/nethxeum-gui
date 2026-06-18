@@ -1356,7 +1356,7 @@ ApplicationWindow {
             fiatApiError("Invalid ticker value: " + ticker);
             return "?.??";
         }
-        return (amount / ticker).toFixed(12);
+        return (amount / ticker).toFixed(8);
     }
 
     function fiatApiUpdateBalance(balance){

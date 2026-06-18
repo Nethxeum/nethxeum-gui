@@ -113,6 +113,10 @@ target_compile_definitions(nethxeum-wallet-gui
     ${Qt5Qml_DEFINITIONS}
 )
 
+if(MINGW)
+    target_compile_options(nethxeum-wallet-gui PRIVATE -U_WINSOCKAPI_)
+endif()
+
 if(APPLE)
     if(NOT ICU_ROOT)
         execute_process(COMMAND brew --prefix icu4c OUTPUT_VARIABLE ICU_ROOT OUTPUT_STRIP_TRAILING_WHITESPACE)
